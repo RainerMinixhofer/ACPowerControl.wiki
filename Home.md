@@ -59,10 +59,12 @@ Then restart the RasPi
     
 Check if I2C is really running on 400kB/sec by executing the following script (e.g. name it i2cspeed.sh and make it executable
 
-    #!/bin/bash
-    var="$(xxd /sys/class/i2c-adapter/i2c-1/of_node/clock-frequency | awk -F': ' '{print $2}')"
-    var=${var//[[:blank:].\}]/}
-    printf "%d\n" 0x$var
+```bash
+#!/bin/bash
+var="$(xxd /sys/class/i2c-adapter/i2c-1/of_node/clock-frequency | awk -F': ' '{print $2}')"
+var=${var//[[:blank:].\}]/}
+printf "%d\n" 0x$var
+```
 
 the result should be `400000`.
 
