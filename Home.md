@@ -115,11 +115,11 @@ Since the I2C address is 0x40 (see above) without changes on the jumpers A0 and 
 The register definition can be found in Table 4 of Section 8.6 of the [INA260 Datasheet](https://www.ti.com/lit/ds/symlink/ina260.pdf).
 
 | Pointer Adress Hex | Register Name            | Function                                                                   | Power-On Reset Value | Type |
-| :----------------: | :----------------------: |: ----------------------------------------------- | :---------------------------: | :-----: |
+| :----------------: | :----------------------: | :----------------------------------------------- | :---------------------------: | :-----: |
 | 00h                | Configuration Register   | All-Register reset, shut voltage and bus<br />voltage ADC conversion times and<br />averaging, operating mode. | 6127                                      | R/W |
 | 01h                | Current Register         | Contains the value of the current flowing<br />through the shunt resistor. | 0000 | R |
 | 02h                | Bus Voltage Register     | Bus voltage measurement data.                    | 0000                                       | R |
-| 03h                | Power Register           | Contains the value of the calculated<<br />power being delivered to the load. | 0000 | R |
+| 03h                | Power Register           | Contains the value of the calculated<br />power being delivered to the load. | 0000 | R |
 | 06h                | Mask/Enable Register     | Alert configuration and Conversion<br />ready flag.| 0000 | R/W |
 | 07h                | Alert Limit Register     | Contains the limit value to compare to<br />the selected Alert function. | 0000 | R/W |
 | FEh                | Manufacturer ID Register | Contains unique manufacturer identification number. | 5449 | R |
