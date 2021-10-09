@@ -1,6 +1,6 @@
-# #Instructions on Raspi Initialization
+# Instructions on Raspi Initialization
 
-## ##Enabling file access to user home directory to be able to remotely edit python scripts with e.g. Spyder
+## Enabling file access to user home directory to be able to remotely edit python scripts with e.g. Spyder
 
 First install samba with
 
@@ -37,7 +37,7 @@ Finally restart samba with
 
 The home shares should be addressable through the usual \\\<server>\<username> URI format.
 
-##Enabling I2C access to MCP23017 port expander and the INA260 power meter:
+## Enabling I2C access to MCP23017 port expander and the INA260 power meter:
 
 The following commands have been taken from [this page](https://tutorials-raspberrypi.de/raspberry-pi-gpios-erweitern-mittels-i2c-port-expander/)
 
@@ -108,7 +108,7 @@ With the two commands
     
 the two relais cards are set back to zero.
 
-##Check accessability and functionality of the INA260 power meter:
+## Check accessability and functionality of the INA260 power meter:
 
 Since the I2C address is 0x40 (see above) without changes on the jumpers A0 and A1 on the INA260 board we'll use this address for accessing the INA260 power meter registers.
 
@@ -157,7 +157,7 @@ and is usually 0x0000. The manufacturer ID Register and the Die ID register can 
     
 and yield 0x5449 and 0x2270 respectively.
 
-##Enable access to SPI controlled OLED Display
+## Enable access to SPI controlled OLED Display
 
     sudo raspi-config
 
@@ -173,7 +173,7 @@ Check if SPI driver has been enabled via:
 should not return any error messages.
 
 
-##Enable access to KY40-Encoder via Kernel Device Driver
+## Enable access to KY40-Encoder via Kernel Device Driver
 
 This follows the explanation in [KY-040 Rotary Encoder with Linux on the Raspberry Pi](https://blog.ploetzli.ch/2018/ky-040-rotary-encoder-linux-raspberry-pi/)
 
