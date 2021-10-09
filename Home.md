@@ -1,6 +1,6 @@
-#Instructions on Raspi Initialization
+# #Instructions on Raspi Initialization
 
-##Enabling file access to user home directory to be able to remotely edit python scripts with e.g. Spyder
+## ##Enabling file access to user home directory to be able to remotely edit python scripts with e.g. Spyder
 
 First install samba with
 
